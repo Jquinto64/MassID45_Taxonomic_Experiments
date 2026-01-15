@@ -1,0 +1,9 @@
+/slogs
+/output
+/archived_scripts
+/models_resized
+/models_vitb16
+/annnotations
+*.tar
+*.pkl
+*.png
